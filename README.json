@@ -130,7 +130,7 @@
                 "open_issues": 15,
                 "owner": "v2ray",
                 "repo": "v2ray-core",
-                "stars": 46909,
+                "stars": 46908,
                 "topics": [
                   "golang",
                   "http-proxy",
@@ -160,7 +160,7 @@
                 "open_issues": 80,
                 "owner": "trailofbits",
                 "repo": "algo",
-                "stars": 30494,
+                "stars": 30493,
                 "topics": [
                   "ansible",
                   "encryption",
@@ -227,7 +227,7 @@
                 "open_issues": 97,
                 "owner": "trojan-gfw",
                 "repo": "trojan",
-                "stars": 19751,
+                "stars": 19750,
                 "topics": [
                   "anticensorship",
                   "antisurveillance",
@@ -293,7 +293,7 @@
                 "open_issues": 37,
                 "owner": "getlantern",
                 "repo": "lantern",
-                "stars": 16958,
+                "stars": 16970,
                 "topics": [
                   "accelerator",
                   "censorship",
@@ -322,7 +322,7 @@
                 "open_issues": 2,
                 "owner": "klzgrad",
                 "repo": "naiveproxy",
-                "stars": 9687,
+                "stars": 9688,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.533Z"
@@ -379,7 +379,7 @@
                 "open_issues": 341,
                 "owner": "TelegramMessenger",
                 "repo": "MTProxy",
-                "stars": 6964,
+                "stars": 6961,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.533Z"
@@ -400,7 +400,7 @@
                 "open_issues": 500,
                 "owner": "yinghuocho",
                 "repo": "firefly-proxy",
-                "stars": 4801,
+                "stars": 4800,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.533Z"
@@ -438,11 +438,11 @@
                 "id": 965639932,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-11-27T17:30:36Z",
+                "last_commit": "2026-11-28T21:20:24Z",
                 "open_issues": 8,
                 "owner": "bivlked",
                 "repo": "amneziawg-installer",
-                "stars": 1634,
+                "stars": 1637,
                 "topics": [
                   "amneziawg",
                   "anti-censorship",
@@ -614,7 +614,7 @@
                 "open_issues": 7,
                 "owner": "hedioum",
                 "repo": "Hedioum-Pool-Tunnel",
-                "stars": 143,
+                "stars": 144,
                 "topics": [
                   "anti-censorship",
                   "censorship-circumvention",
@@ -822,7 +822,7 @@
                 "open_issues": 781,
                 "owner": "HelloZeroNet",
                 "repo": "ZeroNet",
-                "stars": 18779,
+                "stars": 18781,
                 "topics": [
                   "anonymity",
                   "anticensorship",
@@ -856,7 +856,7 @@
                 "open_issues": 106,
                 "owner": "dat-ecosystem",
                 "repo": "dat",
-                "stars": 8216,
+                "stars": 8215,
                 "topics": [
                   "command-line",
                   "dat",
@@ -882,7 +882,7 @@
                 "open_issues": 57,
                 "owner": "Tribler",
                 "repo": "tribler",
-                "stars": 5362,
+                "stars": 5365,
                 "topics": [
                   "bittorrent",
                   "decentralized",
@@ -972,7 +972,7 @@
                 "open_issues": 152,
                 "owner": "ValdikSS",
                 "repo": "GoodbyeDPI",
-                "stars": 28905,
+                "stars": 28903,
                 "topics": [
                   "anticensorship",
                   "censorship-circumvention",
@@ -998,7 +998,7 @@
                 "open_issues": 1,
                 "owner": "gfwlist",
                 "repo": "gfwlist",
-                "stars": 25752,
+                "stars": 25756,
                 "topics": [
                   "anticensorship",
                   "censorship",
@@ -1242,7 +1242,7 @@
                 "open_issues": 10,
                 "owner": "lissy93",
                 "repo": "personal-security-checklist",
-                "stars": 22905,
+                "stars": 22909,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1273,11 +1273,11 @@
                 "id": 146239863,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-28T05:47:04Z",
+                "last_commit": "2026-11-29T04:55:23Z",
                 "open_issues": 2,
                 "owner": "awesome-vpn",
                 "repo": "awesome-vpn",
-                "stars": 7022,
+                "stars": 7027,
                 "topics": [
                   "clash",
                   "clashvergerev",
@@ -1313,7 +1313,7 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-17T23:05:49Z",
-                "open_issues": 22,
+                "open_issues": 25,
                 "owner": "KevinColemanInc",
                 "repo": "awesome-privacy",
                 "stars": 1043,
@@ -1338,7 +1338,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T08:51:26.812Z",
+    "last_updated": "2026-11-29T08:38:47.989Z",
     "original_repository_info": {
       "archived": false,
       "description": "curated list of open-source anti-censorship tools",
