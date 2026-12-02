@@ -17,7 +17,7 @@
                 "id": 4457770,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T22:54:53Z",
+                "last_commit": "2026-12-02T19:15:09Z",
                 "open_issues": 118,
                 "owner": "i2p",
                 "repo": "i2p.i2p",
@@ -130,7 +130,7 @@
                 "open_issues": 14,
                 "owner": "v2ray",
                 "repo": "v2ray-core",
-                "stars": 46908,
+                "stars": 46905,
                 "topics": [
                   "golang",
                   "http-proxy",
@@ -156,11 +156,11 @@
                 "id": 58842707,
                 "language": "Python",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-25T20:23:39Z",
+                "last_commit": "2026-12-02T17:08:31Z",
                 "open_issues": 80,
                 "owner": "trailofbits",
                 "repo": "algo",
-                "stars": 30495,
+                "stars": 30497,
                 "topics": [
                   "ansible",
                   "encryption",
@@ -193,7 +193,7 @@
                 "open_issues": 237,
                 "owner": "StreisandEffect",
                 "repo": "streisand",
-                "stars": 23427,
+                "stars": 23425,
                 "topics": [
                   "ansible",
                   "anyconnect",
@@ -227,7 +227,7 @@
                 "open_issues": 97,
                 "owner": "trojan-gfw",
                 "repo": "trojan",
-                "stars": 19754,
+                "stars": 19752,
                 "topics": [
                   "anticensorship",
                   "antisurveillance",
@@ -256,7 +256,7 @@
                 "open_issues": 291,
                 "owner": "ginuerzh",
                 "repo": "gost",
-                "stars": 18281,
+                "stars": 18282,
                 "topics": [
                   "dns",
                   "go",
@@ -289,11 +289,11 @@
                 "id": 1380117,
                 "language": "Dart",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T16:48:24Z",
-                "open_issues": 37,
+                "last_commit": "2026-12-02T15:54:02Z",
+                "open_issues": 33,
                 "owner": "getlantern",
                 "repo": "lantern",
-                "stars": 16994,
+                "stars": 17008,
                 "topics": [
                   "accelerator",
                   "censorship",
@@ -322,7 +322,7 @@
                 "open_issues": 2,
                 "owner": "klzgrad",
                 "repo": "naiveproxy",
-                "stars": 9707,
+                "stars": 9710,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.533Z"
@@ -339,7 +339,7 @@
                 "id": 3354902,
                 "language": "C",
                 "license": "ISC",
-                "last_commit": "2026-11-26T06:44:48Z",
+                "last_commit": "2026-12-02T08:10:04Z",
                 "open_issues": 8,
                 "owner": "yarrick",
                 "repo": "iodine",
@@ -379,7 +379,7 @@
                 "open_issues": 341,
                 "owner": "TelegramMessenger",
                 "repo": "MTProxy",
-                "stars": 6960,
+                "stars": 6961,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:41:27.533Z"
@@ -438,11 +438,11 @@
                 "id": 965639932,
                 "language": "Shell",
                 "license": "MIT",
-                "last_commit": "2026-12-01T14:57:04Z",
-                "open_issues": 8,
+                "last_commit": "2026-12-02T21:20:23Z",
+                "open_issues": 6,
                 "owner": "bivlked",
                 "repo": "amneziawg-installer",
-                "stars": 1649,
+                "stars": 1657,
                 "topics": [
                   "amneziawg",
                   "anti-censorship",
@@ -791,7 +791,7 @@
                 "open_issues": 8,
                 "owner": "ipfs",
                 "repo": "ipfs",
-                "stars": 23054,
+                "stars": 23053,
                 "topics": [
                   "ipfs",
                   "ipfs-protocol",
@@ -822,7 +822,7 @@
                 "open_issues": 781,
                 "owner": "HelloZeroNet",
                 "repo": "ZeroNet",
-                "stars": 18778,
+                "stars": 18777,
                 "topics": [
                   "anonymity",
                   "anticensorship",
@@ -972,7 +972,7 @@
                 "open_issues": 152,
                 "owner": "ValdikSS",
                 "repo": "GoodbyeDPI",
-                "stars": 28905,
+                "stars": 28906,
                 "topics": [
                   "anticensorship",
                   "censorship-circumvention",
@@ -1242,7 +1242,7 @@
                 "open_issues": 10,
                 "owner": "lissy93",
                 "repo": "personal-security-checklist",
-                "stars": 22928,
+                "stars": 22944,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1273,11 +1273,11 @@
                 "id": 146239863,
                 "language": "Python",
                 "license": "GPL-3.0",
-                "last_commit": "2026-12-01T13:26:56Z",
+                "last_commit": "2026-12-02T19:31:36Z",
                 "open_issues": 2,
                 "owner": "awesome-vpn",
                 "repo": "awesome-vpn",
-                "stars": 7046,
+                "stars": 7052,
                 "topics": [
                   "clash",
                   "clashvergerev",
@@ -1313,10 +1313,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-17T23:05:49Z",
-                "open_issues": 29,
+                "open_issues": 31,
                 "owner": "KevinColemanInc",
                 "repo": "awesome-privacy",
-                "stars": 1044,
+                "stars": 1045,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1338,7 +1338,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T17:16:44.988Z",
+    "last_updated": "2026-12-02T22:38:51.295Z",
     "original_repository_info": {
       "archived": false,
       "description": "curated list of open-source anti-censorship tools",
